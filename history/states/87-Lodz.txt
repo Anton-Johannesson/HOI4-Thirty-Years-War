@@ -6,6 +6,7 @@ state={
 	state_category = town
 	history={
 		owner = PLC
+		add_core_of = PLC
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2

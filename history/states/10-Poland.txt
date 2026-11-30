@@ -7,6 +7,7 @@ state={
 
 	history={
 		owner = PLC
+		add_core_of = PLC
 		victory_points = {
 			3544 25
 		}

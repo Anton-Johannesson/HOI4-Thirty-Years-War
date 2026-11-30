@@ -10,6 +10,7 @@ state={
 			406 1
 		}
 		owner = PLC
+		add_core_of = PLC
 		buildings = {
 			infrastructure = 2
 		}

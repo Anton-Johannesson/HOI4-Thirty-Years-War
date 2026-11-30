@@ -1,0 +1,8 @@
+focus_tree = {
+ id = PLC_focus
+ country = { factor = 0 modifier = { add = 10 tag = PLC } }
+ default = no
+ focus = { id = PLC_vasa_dynasty icon = GFX_goal_generic_political_reform x = 1 y = 0 cost = 8 completion_reward = { add_political_power = 50 set_country_flag = tyw_vasa_authority } }
+ focus = { id = PLC_defend_livonia icon = GFX_goal_generic_allies_build_infantry x = 0 y = 1 cost = 10 prerequisite = { focus = PLC_vasa_dynasty } completion_reward = { add_war_support = 0.05 set_country_flag = tyw_defend_livonia } }
+ focus = { id = PLC_negotiate_altmark icon = GFX_goal_generic_diplomatic_treaty x = 2 y = 1 cost = 10 prerequisite = { focus = PLC_vasa_dynasty } completion_reward = { add_stability = 0.05 set_country_flag = tyw_altmark_negotiation } }
+}

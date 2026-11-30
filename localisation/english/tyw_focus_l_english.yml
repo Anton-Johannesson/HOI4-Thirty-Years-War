@@ -31,3 +31,12 @@ l_english:
  HES_recruit_veterans_desc:0 "William V later used recruitment and Swedish subsidies to sustain Hesse-Kassel's participation."
  HES_join_heilbronn:0 "Coordinate with the Heilbronn League"
  HES_join_heilbronn_desc:0 "The Heilbronn League formed in 1633 after Gustavus Adolphus's death."
+l_english:
+ PLC_vasa_dynasty:0 "The Vasa Monarchy"
+ PLC_vasa_dynasty_desc:0 "Sigismund III's dynastic claim to Sweden and the Commonwealth's elective political system shape royal policy."
+ PLC_defend_livonia:0 "Defend Livonia"
+ PLC_defend_livonia_desc:0 "The Swedish-Polish conflict over Livonia and the Baltic continues alongside the crisis in the Empire."
+ PLC_negotiate_altmark:0 "Negotiate at Altmark"
+ PLC_negotiate_altmark_desc:0 "The six-year truce of 1629 leaves Sweden in control of much of Livonia and Prussian customs income."
+ STATE_55:0 "Hesse-Kassel"
+ STATE_735:0 "Savoy"
