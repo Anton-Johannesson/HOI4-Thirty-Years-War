@@ -30,3 +30,9 @@ The Commonwealth tag is currently only a country definition and history entry; i
 The named major powers have country histories and country-specific openings. Dated decisions now provide milestone choices for Bohemia, the Habsburg Monarchy, Bavaria, the Palatinate, Denmark-Norway, Sweden, France, Spain, the Dutch Republic, Saxony, Brandenburg and the Commonwealth. Decisions are political abstractions using political power and stability; they do not represent exact historical budgets or force the historical result.
 
 This roster is still incomplete against the intended campaign: Savoy, Hesse-Kassel, and additional imperial estates/leagues have not yet been added. The Commonwealth currently lacks owned states. All countries still need complete state assignments, leaders/advisors with dated succession, balanced period-specific research, and conditional event/focus branches. Do not treat the current campaign as fully playable until those are implemented and the game log is clean.
+
+## Map assignment pass
+
+Using the installed game's state definitions, the campaign now assigns playable land to the Polish-Lithuanian Commonwealth (Poland and Lithuania approximated through modern Polish/Lithuanian states), Savoy (Savoy and Piedmont), and Hesse-Kassel (represented by the modern Nassau state as a geographic proxy). Sweden receives Uusimaa, Denmark retains Jutland and Schleswig-Holstein, the Dutch retain Gelderland and Friesland, and Spain holds modern Flanders/Wallonia as a proxy for the Spanish Netherlands. Austria receives Upper Austria and Tyrol.
+
+These are state-level approximations on a modern map, not reconstructed 1618 provincial borders. The full HRE remains represented by selected playable estates rather than an emperor-owned sovereign state; Spanish Netherlands is represented as Spanish territory. More imperial states and the precise 1618 ownership of Baltic/Livonian territories remain to be mapped and reviewed.

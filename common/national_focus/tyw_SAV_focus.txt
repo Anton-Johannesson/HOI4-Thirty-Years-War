@@ -1,0 +1,8 @@
+focus_tree = {
+ id = SAV_focus
+ country = { factor = 0 modifier = { add = 10 tag = SAV } }
+ default = no
+ focus = { id = SAV_balance_great_powers icon = GFX_goal_generic_diplomatic_treaty x = 1 y = 0 cost = 8 completion_reward = { add_political_power = 50 set_country_flag = tyw_savoy_diplomacy } }
+ focus = { id = SAV_mantuan_succession icon = GFX_goal_generic_political_pressure x = 0 y = 1 cost = 10 prerequisite = { focus = SAV_balance_great_powers } completion_reward = { add_war_support = 0.05 set_country_flag = tyw_mantuan_succession } }
+ focus = { id = SAV_secure_alpine_passes icon = GFX_goal_generic_construct_civ_factory x = 2 y = 1 cost = 10 prerequisite = { focus = SAV_balance_great_powers } completion_reward = { add_stability = 0.05 set_country_flag = tyw_savoy_alpine_defence } }
+}

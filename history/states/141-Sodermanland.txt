@@ -1,28 +1,28 @@
+
 state = {
 	id = 141
-	name = "STATE_141"
+	name = "STATE_141" # Svealand
 	manpower = 1488181
 	state_category = city
 	
 	resources = {
-		steel = 24
-		aluminium = 2
+		steel = 24 # was: 40
+		aluminium = 2 # was: 4
 	}
 
 	history = {
 		owner = TSW
-		add_core_of = TSW
 
 		victory_points = {
-			6050 20
+			6050 20 # Stockholm
 		}
 
 		victory_points = {
-			9149 3
+			9149 3 # Uppsala
 		}
 
 		buildings = {
-			infrastructure = 4
+			infrastructure = 4 #was: 7
 			arms_factory = 2
 			industrial_complex = 3
 			dockyard = 1
@@ -32,6 +32,9 @@ state = {
 				coastal_bunker = 3
 			}
 		}
+
+		add_core_of = SWE
+
 	}
 
 	provinces = {
@@ -40,3 +43,4 @@ state = {
 
 	local_supplies = 0.0 
 }
+

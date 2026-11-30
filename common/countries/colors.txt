@@ -10,3 +10,5 @@ TPL = { color = rgb { 153 76 178 } color_ui = rgb { 153 76 178 } }
 TSP = { color = rgb { 217 153 26 } color_ui = rgb { 217 153 26 } }
 TSW = { color = rgb { 38 115 191 } color_ui = rgb { 38 115 191 } }
 PLC = { color = rgb { 191 46 41 } color_ui = rgb { 191 46 41 } }
+SAV = { color = rgb { 166 191 89 } color_ui = rgb { 166 191 89 } }
+HES = { color = rgb { 89 140 76 } color_ui = rgb { 89 140 76 } }

@@ -1,1 +1,3 @@
 PLC = "countries/Polish_Lithuanian_Commonwealth.txt"
+SAV = "countries/Savoy.txt"
+HES = "countries/Hesse_Kassel.txt"

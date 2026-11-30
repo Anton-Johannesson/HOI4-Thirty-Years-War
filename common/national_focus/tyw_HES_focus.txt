@@ -1,0 +1,8 @@
+focus_tree = {
+ id = HES_focus
+ country = { factor = 0 modifier = { add = 10 tag = HES } }
+ default = no
+ focus = { id = HES_landgrave_authority icon = GFX_goal_generic_political_reform x = 1 y = 0 cost = 8 completion_reward = { add_political_power = 50 set_country_flag = tyw_hesse_authority } }
+ focus = { id = HES_recruit_veterans icon = GFX_goal_generic_allies_build_infantry x = 0 y = 1 cost = 10 prerequisite = { focus = HES_landgrave_authority } completion_reward = { add_war_support = 0.05 add_command_power = 10 set_country_flag = tyw_hesse_recruitment } }
+ focus = { id = HES_join_heilbronn icon = GFX_goal_generic_diplomatic_treaty x = 2 y = 1 cost = 10 prerequisite = { focus = HES_landgrave_authority } completion_reward = { add_political_power = 25 set_country_flag = tyw_hesse_heilbronn } }
+}
