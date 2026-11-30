@@ -4,5 +4,5 @@ tags={
 	"Historical"
 }
 name="Thirty Years War"
-supported_version="1.18.1.0"
+supported_version="1.20.*"
 remote_file_id="3723820489"

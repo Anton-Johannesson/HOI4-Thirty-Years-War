@@ -3,6 +3,8 @@ bookmarks = {
         name = "TYW_BOOKMARK_NAME"
         desc = "TYW_BOOKMARK_DESC"
         date = 1618.5.23.12
+        # Set the historical campaign as the default new-game bookmark.
+        default = yes
         picture = "GFX_select_date_1939"
         default_country = "BOH"
         filters = { new_content continent }
