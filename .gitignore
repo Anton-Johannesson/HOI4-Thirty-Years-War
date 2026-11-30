@@ -1,0 +1,27 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temporary files and local backups
+*.tmp
+*.bak
+*.orig
+*.old
+
+# Local game logs and crash dumps
+error.log
+game.log
+text.log
+setup.log
+logs/
+crashes/
+*.dmp
+
+# Launcher-generated Workshop descriptors; keep descriptor.mod
+ugc_*.mod
