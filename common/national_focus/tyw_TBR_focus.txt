@@ -2,13 +2,7 @@ focus_tree = {
     id = TBR_focus
     country = { factor = 0 modifier = { add = 10 tag = TBR } }
     default = no
-
-    focus = {
-        id = TBR_hohenzollern_dynasty
-        icon = GFX_goal_generic_political_reform
-        x = 0
-        y = 0
-        cost = 10
-        completion_reward = {}
-    }
+    focus = { id = TBR_hohenzollern_dynasty icon = GFX_goal_generic_political_pressure x = 1 y = 0 cost = 8 completion_reward = { add_political_power = 50 set_country_flag = tyw_brandenburg_dynasty } }
+    focus = { id = TBR_preserve_neutrality icon = GFX_goal_generic_military_deal x = 0 y = 1 cost = 10 prerequisite = { focus = TBR_hohenzollern_dynasty } completion_reward = { add_stability = 0.05 set_country_flag = tyw_brandenburg_neutrality } }
+    focus = { id = TBR_secure_pomeranian_claim icon = GFX_goal_generic_more_territorial_claims x = 2 y = 1 cost = 10 prerequisite = { focus = TBR_hohenzollern_dynasty } completion_reward = { add_war_support = 0.05 set_country_flag = tyw_brandenburg_pomerania } }
 }

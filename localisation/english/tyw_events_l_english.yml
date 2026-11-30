@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  tyw.1.t:0 "The Defenestration of Prague"
  tyw.1.d:0 "On 23 May 1618, Protestant Bohemian estates cast royal governors from Prague Castle. The revolt grows from disputes over the Letter of Majesty, the succession and royal authority; a general European war is not yet inevitable."
  tyw.1.a:0 "The estates have taken up arms."
@@ -7,7 +7,8 @@ l_english:
  tyw.2.a:0 "Frederick accepts the dangerous crown."
  tyw.3.t:0 "Defeat at White Mountain"
  tyw.3.d:0 "The imperial and Catholic League armies defeat the Bohemian forces outside Prague on 8 November 1620. Frederick's short reign collapses; the subsequent executions, confiscations and forced recatholicisation reshape Bohemia."
- tyw.3.a:0 "The revolt is crushed."
+ tyw.3.a:0 "The resistance holds."
+ tyw.3.b:0 "The revolt is crushed."
  tyw.4.t:0 "Christian IV Intervenes"
  tyw.4.d:0 "In 1625, Christian IV of Denmark-Norway enters the conflict, seeking to protect his influence as a prince of the Empire and the Protestant cause. His intervention ends with the Peace of Lübeck in 1629."
  tyw.4.a:0 "The northern princes take the field."

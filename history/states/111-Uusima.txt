@@ -3,22 +3,22 @@ state = {
 	id = 111
 	name = "STATE_111" # UUSIMA
 	manpower = 559000
-	
+
 	state_category = large_town
-	
+
 	history = {
 		owner = TSW
-		add_core_of = FIN
+        add_core_of = TSW
 		victory_points = { #Helsinki
-			11105 15 
+			11105 15
 		}
 
 		victory_points = { #Porvoo
-			6009 1 
+			6009 1
 		}
 
 		victory_points = { #Hanko
-			11211 1 
+			11211 1
 		}
 
 		buildings = {
@@ -34,9 +34,8 @@ state = {
 	}
 
 	provinces={
-		204 3161 6009 6108 6144 9129 11105 11211 
+		204 3161 6009 6108 6144 9129 11105 11211
 	}
 
-	local_supplies=0.0 
+	local_supplies=0.0
 }
-

@@ -2,13 +2,7 @@ focus_tree = {
     id = TSP_focus
     country = { factor = 0 modifier = { add = 10 tag = TSP } }
     default = no
-
-    focus = {
-        id = TSP_support_habsburgs
-        icon = GFX_goal_generic_political_reform
-        x = 0
-        y = 0
-        cost = 10
-        completion_reward = {}
-    }
+    focus = { id = TSP_support_habsburgs icon = GFX_goal_generic_military_deal x = 1 y = 0 cost = 8 completion_reward = { add_political_power = 50 set_country_flag = tyw_spanish_support } }
+    focus = { id = TSP_secure_flanders_road icon = GFX_goal_generic_trade x = 0 y = 1 cost = 10 prerequisite = { focus = TSP_support_habsburgs } completion_reward = { add_war_support = 0.05 set_country_flag = tyw_flanders_road } }
+    focus = { id = TSP_manage_crown_finance icon = GFX_goal_generic_production x = 2 y = 1 cost = 10 prerequisite = { focus = TSP_support_habsburgs } completion_reward = { add_stability = 0.05 set_country_flag = tyw_spanish_finance } }
 }

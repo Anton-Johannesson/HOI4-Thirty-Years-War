@@ -1,3 +1,5 @@
+set_research_slots = 2
+oob = "BOH_1618"
 capital = 9
 
 set_politics = {
@@ -13,7 +15,6 @@ set_war_support = 0.50
 create_country_leader = {
     name = "Ferdinand II"
     desc = "POLITICS_BOH_FERDINAND_II_DESC"
-    picture = "GFX_portrait_BOH_ferdinand_ii"
     expire = "1637.2.15"
     ideology = despotism
     traits = { }
@@ -21,5 +22,7 @@ create_country_leader = {
 
 set_technology = {
     infantry_weapons = 1
-    tech_support = 1
+    tyw_pike_shot_drill = 1
+
 }
+add_ideas = { tyw_imperial_estates }

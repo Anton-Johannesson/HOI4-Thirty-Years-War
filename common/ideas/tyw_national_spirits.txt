@@ -1,0 +1,64 @@
+ideas = {
+    country = {
+        tyw_habsburg_dynasty = {
+            picture = generic_flexible_foreign_policy
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { political_power_gain = 0.05 stability_factor = -0.05 }
+        }
+        tyw_imperial_estates = {
+            picture = generic_constitutional_guarantees
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { political_power_gain = -0.05 stability_factor = -0.05 }
+        }
+        tyw_catholic_league = {
+            picture = generic_fortify_the_borders
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { war_support_factor = 0.05 }
+        }
+        tyw_elective_monarchy = {
+            picture = generic_constitutional_guarantees
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { stability_factor = -0.05 political_power_gain = 0.05 }
+        }
+        tyw_dutch_truce = {
+            picture = generic_flexible_foreign_policy
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { stability_factor = 0.05 }
+        }
+        tyw_fiscal_strain = {
+            picture = generic_foreign_capital
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { political_power_gain = -0.05 war_support_factor = -0.05 }
+        }
+        tyw_swedish_reforms = {
+            picture = generic_artillery_regiments
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { army_org = 0.05 }
+        }
+        tyw_estate_autonomy = {
+            picture = generic_war_preparation
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { political_power_gain = -0.05 stability_factor = -0.05 }
+        }
+        tyw_savoy_dynastic_ambition = {
+            picture = generic_deal_with_the_devil2
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { political_power_gain = 0.05 stability_factor = -0.05 }
+        }
+        tyw_danish_crown = {
+            picture = generic_flexible_foreign_policy
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = { stability_factor = 0.05 }
+        }
+    }
+}

@@ -2,13 +2,7 @@ focus_tree = {
     id = SAX_focus
     country = { factor = 0 modifier = { add = 10 tag = SAX } }
     default = no
-
-    focus = {
-        id = SAX_lutheran_bastion
-        icon = GFX_goal_generic_political_reform
-        x = 0
-        y = 0
-        cost = 10
-        completion_reward = {}
-    }
+    focus = { id = SAX_lutheran_bastion icon = GFX_goal_generic_defence x = 1 y = 0 cost = 8 completion_reward = { add_stability = 0.05 set_country_flag = tyw_saxon_lutheran } }
+    focus = { id = SAX_neutrality_policy icon = GFX_goal_generic_military_deal x = 0 y = 1 cost = 10 prerequisite = { focus = SAX_lutheran_bastion } completion_reward = { add_political_power = 50 set_country_flag = tyw_saxon_neutrality } }
+    focus = { id = SAX_prague_settlement icon = GFX_goal_generic_political_pressure x = 2 y = 1 cost = 10 prerequisite = { focus = SAX_lutheran_bastion } completion_reward = { add_stability = 0.05 set_country_flag = tyw_saxon_prague } }
 }

@@ -4,7 +4,7 @@ focus_tree = {
     default = no
     focus = {
         id = TSW_baltic_security
-        icon = GFX_goal_generic_navy
+        icon = GFX_goal_generic_cavalry
         x = 1
         y = 0
         cost = 8
@@ -12,7 +12,7 @@ focus_tree = {
     }
     focus = {
         id = TSW_truce_altmark
-        icon = GFX_goal_generic_diplomatic_treaty
+        icon = GFX_goal_generic_military_deal
         x = 0
         y = 1
         cost = 10
@@ -21,7 +21,7 @@ focus_tree = {
     }
     focus = {
         id = TSW_intervene_empire
-        icon = GFX_goal_generic_allies_build_infantry
+        icon = GFX_goal_generic_small_arms
         x = 2
         y = 1
         cost = 10

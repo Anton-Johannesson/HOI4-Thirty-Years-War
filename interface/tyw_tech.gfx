@@ -1,0 +1,8 @@
+spriteTypes = {
+    SpriteType = { name = "GFX_tyw_pike_shot_drill_medium" texturefile = "gfx/interface/technologies/infantry_weapons.dds" }
+    SpriteType = { name = "GFX_tyw_musket_volley_medium" texturefile = "gfx/interface/technologies/infantry_weapons2.dds" }
+    SpriteType = { name = "GFX_tyw_swedish_brigade_medium" texturefile = "gfx/interface/technologies/infantry_weapons3.dds" }
+    SpriteType = { name = "GFX_tyw_siege_train_medium" texturefile = "gfx/interface/technologies/artillery1.dds" }
+    SpriteType = { name = "GFX_tyw_field_fortification_medium" texturefile = "gfx/interface/technologies/engineers.dds" }
+    SpriteType = { name = "GFX_tyw_trace_italienne_medium" texturefile = "gfx/interface/technologies/engineers2.dds" }
+}

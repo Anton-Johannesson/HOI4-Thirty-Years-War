@@ -11,11 +11,8 @@ state = {
 
 	history = {
 
-		owner = HES
-		add_core_of = GER
-		add_core_of = HES
-		add_core_of = PRE
-
+		owner = THK
+        add_core_of = THK
 		buildings = {
 
 			infrastructure = 4
@@ -54,9 +51,8 @@ state = {
 	}
 
 	provinces = {
-		564 589 3397 3524 3574 6444 6488 6549 9486 9524 9547 11445 11533 11560 
+		564 589 3397 3524 3574 6444 6488 6549 9486 9524 9547 11445 11533 11560
 	}
 
-	local_supplies = 15.0 
+	local_supplies = 15.0
 }
-

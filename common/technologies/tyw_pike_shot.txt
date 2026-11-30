@@ -1,0 +1,52 @@
+technologies = {
+    tyw_pike_shot_drill = {
+        category_infantry = { soft_attack = 0.05 }
+        path = { leads_to_tech = tyw_musket_volley research_cost_coeff = 1 }
+        research_cost = 1
+        start_year = 1618
+        folder = { name = infantry_folder position = { x = 0 y = 16 } }
+        categories = { infantry_tech }
+        ai_will_do = { factor = 1 }
+    }
+    tyw_musket_volley = {
+        category_infantry = { soft_attack = 0.05 breakthrough = 0.03 }
+        path = { leads_to_tech = tyw_swedish_brigade research_cost_coeff = 1 }
+        research_cost = 1.5
+        start_year = 1625
+        folder = { name = infantry_folder position = { x = 0 y = 17 } }
+        categories = { infantry_tech }
+        ai_will_do = { factor = 1 }
+    }
+    tyw_swedish_brigade = {
+        category_infantry = { breakthrough = 0.05 defense = 0.05 }
+        research_cost = 2
+        start_year = 1631
+        folder = { name = infantry_folder position = { x = 0 y = 18 } }
+        categories = { infantry_tech }
+        ai_will_do = { factor = 1 }
+    }
+    tyw_siege_train = {
+        category_artillery = { soft_attack = 0.08 }
+        research_cost = 1.5
+        start_year = 1618
+        folder = { name = artillery_folder position = { x = 0 y = 16 } }
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+    }
+    tyw_field_fortification = {
+        category_infantry = { defense = 0.05 }
+        research_cost = 1.5
+        start_year = 1620
+        folder = { name = infantry_folder position = { x = 0 y = 16 } }
+        categories = { engineers_tech }
+        ai_will_do = { factor = 1 }
+    }
+    tyw_trace_italienne = {
+        category_infantry = { defense = 0.08 }
+        research_cost = 2
+        start_year = 1620
+        folder = { name = infantry_folder position = { x = 1 y = 16 } }
+        categories = { engineers_tech }
+        ai_will_do = { factor = 1 }
+    }
+}

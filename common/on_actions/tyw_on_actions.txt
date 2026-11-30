@@ -10,7 +10,7 @@ on_actions = {
                 if = { limit = { tag = TSP } country_event = { id = tyw_leaders.5 } }
                 if = { limit = { tag = PLC } country_event = { id = tyw_leaders.6 } }
                 if = { limit = { tag = SAV } country_event = { id = tyw_leaders.7 } }
-                if = { limit = { tag = HES } country_event = { id = tyw_leaders.8 } }
+                if = { limit = { tag = THK } country_event = { id = tyw_leaders.8 } }
                 if = { limit = { tag = BOH } country_event = { id = tyw_leaders.9 } }
                 if = { limit = { tag = HAB } country_event = { id = tyw_leaders.10 } }
             }

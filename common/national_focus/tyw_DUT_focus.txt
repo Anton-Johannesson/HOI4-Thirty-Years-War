@@ -2,13 +2,7 @@ focus_tree = {
     id = DUT_focus
     country = { factor = 0 modifier = { add = 10 tag = DUT } }
     default = no
-
-    focus = {
-        id = DUT_eighty_years_war
-        icon = GFX_goal_generic_political_reform
-        x = 0
-        y = 0
-        cost = 10
-        completion_reward = {}
-    }
+    focus = { id = DUT_eighty_years_war icon = GFX_goal_generic_major_war x = 1 y = 0 cost = 8 completion_reward = { add_war_support = 0.05 set_country_flag = tyw_dutch_war } }
+    focus = { id = DUT_resume_war_1621 icon = GFX_goal_generic_small_arms x = 0 y = 1 cost = 10 prerequisite = { focus = DUT_eighty_years_war } completion_reward = { add_command_power = 10 set_country_flag = tyw_dutch_resume_war } }
+    focus = { id = DUT_trade_finance icon = GFX_goal_generic_positive_trade_relations x = 2 y = 1 cost = 10 prerequisite = { focus = DUT_eighty_years_war } completion_reward = { add_political_power = 50 set_country_flag = tyw_dutch_finance } }
 }

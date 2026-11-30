@@ -1,4 +1,4 @@
-l_english:
+﻿l_english:
  BOH:0 "Bohemia"
  BOH_ADJ:0 "Bohemian"
  HAB:0 "Habsburg Monarchy"
@@ -57,7 +57,7 @@ l_english:
 l_english:
  SAV:0 "Duchy of Savoy"
  SAV_ADJ:0 "Savoyard"
- HES:0 "Landgraviate of Hesse-Kassel"
- HES_ADJ:0 "Hessian"
+ THK:0 "Landgraviate of Hesse-Kassel"
+ THK_ADJ:0 "Hessian"
  POLITICS_SAVOY_CHARLES_EMMANUEL_DESC:0 "Charles Emmanuel I sought to expand Savoy's influence between France and the Habsburgs. In 1618 he was preparing to exploit the Mantuan succession crisis."
  POLITICS_HESSE_MAURICE_DESC:0 "Landgrave Maurice of Hesse-Kassel supported Protestant interests. His son William V later aligned with Sweden and the Heilbronn League."

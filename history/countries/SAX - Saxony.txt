@@ -1,3 +1,5 @@
+set_research_slots = 2
+oob = "SAX_1618"
 capital = 65
 
 set_politics = {
@@ -13,7 +15,6 @@ set_war_support = 0.50
 create_country_leader = {
     name = "John George I"
     desc = "POLITICS_JOHN_GEORGE_I_DESC"
-    picture = "GFX_portrait_SAX_john_george_i"
     expire = "1656.10.8"
     ideology = despotism
     traits = { }
@@ -21,5 +22,7 @@ create_country_leader = {
 
 set_technology = {
     infantry_weapons = 1
-    tech_support = 1
+    tyw_pike_shot_drill = 1
+
 }
+add_ideas = { tyw_estate_autonomy }

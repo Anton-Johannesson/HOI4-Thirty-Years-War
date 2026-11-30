@@ -1,3 +1,5 @@
+set_research_slots = 2
+oob = "DUT_1618"
 capital = 7
 
 set_politics = {
@@ -13,7 +15,6 @@ set_war_support = 0.50
 create_country_leader = {
     name = "Maurice of Nassau"
     desc = "POLITICS_MAURICE_OF_NASSAU_DESC"
-    picture = "GFX_portrait_DUT_maurice_of_nassau"
     expire = "1625.4.23"
     ideology = despotism
     traits = { }
@@ -21,7 +22,9 @@ create_country_leader = {
 
 set_technology = {
     infantry_weapons = 1
-    tech_support = 1
+    tyw_pike_shot_drill = 1
+
 }
 
 set_convoys = 50
+add_ideas = { tyw_dutch_truce }

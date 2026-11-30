@@ -7,8 +7,8 @@ state={
 	}
 
 	history={
-		owner = PLC
-		add_core_of = PLC
+		owner = TSW
+        add_core_of = TSW
 		victory_points = {
 			3174 3 #Parnu
 		}
@@ -19,17 +19,14 @@ state={
 			air_base = 2
 
 		}
-		add_core_of = EST
-
 	}
 
 	provinces={
-		83 308 3074 3174 6381 11291 
+		83 308 3074 3174 6381 11291
 	}
 
-	local_supplies=6.0 
+	local_supplies=6.0
 	manpower=423070
 	buildings_max_level_factor=1.000
 	state_category=rural
 }
-

@@ -1,8 +1,7 @@
 tyw_minor_decisions = {
-    icon = generic_political_discourse
 
     SAV_mantuan_crisis = {
-        icon = generic_diplomatic_exchange
+        icon = generic_political_discourse
         allowed = { original_tag = SAV }
         cost = 75
         available = { date > 1626.1.1 date < 1629.1.1 NOT = { has_country_flag = tyw_mantuan_succession } }
@@ -10,15 +9,15 @@ tyw_minor_decisions = {
         ai_will_do = { factor = 0.5 }
     }
     HES_heilbronn_league = {
-        icon = generic_diplomatic_exchange
-        allowed = { original_tag = HES }
+        icon = generic_political_discourse
+        allowed = { original_tag = THK }
         cost = 50
         available = { date > 1632.1.1 date < 1635.1.1 NOT = { has_country_flag = tyw_hesse_heilbronn } }
         complete_effect = { set_country_flag = tyw_hesse_heilbronn add_war_support = 0.05 }
         ai_will_do = { factor = 0.6 }
     }
     PLC_altmark = {
-        icon = generic_diplomatic_exchange
+        icon = generic_political_discourse
         allowed = { original_tag = PLC }
         cost = 75
         available = { date > 1628.1.1 date < 1630.1.1 NOT = { has_country_flag = tyw_altmark_signed } }

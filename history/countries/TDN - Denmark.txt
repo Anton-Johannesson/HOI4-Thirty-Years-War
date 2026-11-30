@@ -1,3 +1,5 @@
+set_research_slots = 2
+oob = "TDN_1618"
 capital = 37
 
 set_politics = {
@@ -13,7 +15,6 @@ set_war_support = 0.50
 create_country_leader = {
     name = "Christian IV"
     desc = "POLITICS_CHRISTIAN_IV_DESC"
-    picture = "GFX_portrait_TDN_christian_iv"
     expire = "1648.2.28"
     ideology = despotism
     traits = { }
@@ -21,7 +22,9 @@ create_country_leader = {
 
 set_technology = {
     infantry_weapons = 1
-    tech_support = 1
+    tyw_pike_shot_drill = 1
+
 }
 
 set_convoys = 50
+add_ideas = { tyw_danish_crown }

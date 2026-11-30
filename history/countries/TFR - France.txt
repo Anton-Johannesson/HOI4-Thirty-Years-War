@@ -1,3 +1,5 @@
+set_research_slots = 2
+oob = "TFR_1618"
 capital = 16
 
 set_politics = {
@@ -13,7 +15,6 @@ set_war_support = 0.50
 create_country_leader = {
     name = "Louis XIII"
     desc = "POLITICS_LOUIS_XIII_DESC"
-    picture = "GFX_portrait_TFR_louis_xiii"
     expire = "1643.5.14"
     ideology = despotism
     traits = { }
@@ -21,5 +22,7 @@ create_country_leader = {
 
 set_technology = {
     infantry_weapons = 1
-    tech_support = 1
+    tyw_pike_shot_drill = 1
+
 }
+add_ideas = { tyw_fiscal_strain }

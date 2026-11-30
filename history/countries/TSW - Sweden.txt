@@ -1,3 +1,5 @@
+set_research_slots = 2
+oob = "TSW_1618"
 capital = 141
 
 set_politics = {
@@ -13,7 +15,6 @@ set_war_support = 0.50
 create_country_leader = {
     name = "Gustav II Adolf"
     desc = "POLITICS_GUSTAV_II_ADOLF_DESC"
-    picture = "GFX_portrait_TSW_gustav_ii_adolf"
     expire = "1632.11.16"
     ideology = despotism
     traits = { }
@@ -21,7 +22,9 @@ create_country_leader = {
 
 set_technology = {
     infantry_weapons = 1
-    tech_support = 1
+    tyw_pike_shot_drill = 1
+
 }
 
 set_convoys = 50
+add_ideas = { tyw_swedish_reforms }

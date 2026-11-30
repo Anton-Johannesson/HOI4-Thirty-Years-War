@@ -1,38 +1,29 @@
 # HOI4 Thirty Years' War
 
-This repository is an early total-conversion prototype for a 1618 bookmark. Eleven custom tags, partial country/state history, a Bohemian opening focus, and a scripted chronology are present. The vanilla HOI4 map and most vanilla countries remain, so this is not yet a complete Europe-wide campaign.
+A Hearts of Iron IV campaign prototype beginning on 23 May 1618. It reuses the installed game's province map and current state boundaries to represent the principal powers and selected imperial estates.
 
-## Current campaign content
+## Playable roster in this build
 
-- Start date: 23 May 1618, the Prague Defenestration.
-- Bohemian focus choices cover the estates' liberties, Protestant support, the crown question and mobilisation.
-- The event chronology covers the Bohemian revolt and crown crisis, White Mountain, the Danish and Swedish interventions, French entry, and Westphalia.
-- These later events are narrative milestones. They do not automatically declare wars, change owners, spawn historically composed armies, or implement treaty clauses. Player choices and the game state can diverge from history, so the fixed chronology is a scaffold rather than a simulation.
+Bohemia (BOH), Habsburg Monarchy (HAB), Bavaria (BAV), Palatinate (TPL), Sweden (TSW), Denmark-Norway (TDN), France (TFR), Spanish Monarchy (TSP), Dutch Republic (DUT), Saxony (SAX), Brandenburg (TBR), Polish-Lithuanian Commonwealth (PLC), Savoy (SAV), and Hesse-Kassel (THK). Each has country history, a 1618 order of battle and a country-specific focus tree. The map pass transfers states to these tags and adds matching cores.
 
-## Historical assumptions and known gaps
+## Systems implemented
 
-The start precedes Frederick V's acceptance of the Bohemian crown in 1619. The chain places White Mountain around 1620, Christian IV's intervention in 1625, Sweden's intervention around 1630, French entry in 1635, and Westphalia in 1648. These are approximate timings. The sequence currently narrates events from the Bohemian perspective and needs country-specific responses, conditional branches and a genuinely negotiated peace.
+- Dated political decisions for the main interventions and settlements, including Altmark, Lübeck, Bärwalde, the French declaration of war, and the Mantuan succession crisis.
+- A chronological event chain for the Bohemian revolt and the Danish, Swedish, French and Westphalian phases. The White Mountain branch checks who controls Bohemia.
+- Historical leader successions scheduled from the 1618 start for the main powers, including Gustavus Adolphus/Christina, the Vasa kings, the French and Danish successions, the Spanish crown, Savoy, Hesse-Kassel and the Habsburg emperors.
+- Initial pike-and-shot formations built from infantry and cavalry battalions, plus a small research layer for firearms drill, Swedish brigade tactics, siege artillery and fortification.
+- National spirits abstract dynastic ties, estate privileges, fiscal strain and military reforms.
 
-The existing map reuses modern HOI4 state boundaries and province assignments. Names and borders therefore do not correspond to the seventeenth-century Empire. The small number of converted states also leaves modern-era countries and content elsewhere. The state files need a dedicated map/history pass before the campaign can represent Europe accurately.
+These systems are playable abstractions. The decisions do not reproduce historical budgets, all treaties are not enforced, and the event chain does not force the historical result if the player changes control of the map.
 
-The project still uses vanilla military equipment and many modern state definitions. There is no custom Pike-and-Shot technology tree, complete order of battle, or developed economy/war-finance system. HOI4's industrial and supply mechanics need deliberate adaptation before they can stand in for mercenary recruitment, sieges and fiscal strain.
+## Map and historical limits
 
-## Loading
+The campaign uses modern state borders, not reconstructed seventeenth-century provinces. Poland-Lithuania is approximated with current Polish and Lithuanian states; Hesse-Kassel uses the current Hessen/Nassau state; Savoy uses Savoy and Piedmont. Spain controls the Spanish Netherlands states in this scenario, while the Dutch Republic retains the northern provinces. Denmark-Norway includes Norway. Several smaller imperial estates remain grouped under modern country tags, so the Holy Roman Empire's constitutional structure and the Catholic League are represented only in part.
 
-Enable the mod through the HOI4 launcher and select the 1618 bookmark. The descriptor targets HOI4 1.18.1; adjust it if the installed game version differs. This workspace has not been validated in the game executable, so inspect `error.log` after launch.
+The base game still contains modern equipment and research categories. Most post-1918 technologies are far ahead of the campaign date, while the custom Pike-and-Shot technologies provide a small period layer. Factories, supply, manpower and combat are still HOI4 abstractions and need in-game balancing. There is no full advisor roster, no complete prince-by-prince map, and no negotiated Westphalia peace conference yet.
 
-Recent country-specific additions include Swedish, Danish and French focus branches and a Polish-Lithuanian Commonwealth tag with Sigismund III Vasa as ruler. The Baltic context matters: Sweden remained engaged with the Commonwealth until the 1629 Truce of Altmark, mediated in part by France, before its 1630 German landing. France's 1631 Treaty of Bärwalde subsidised the Swedish war effort; France entered open war against Spain in 1635. Denmark's 1625 intervention arose from Christian IV's position as both king and imperial prince, and ended with Lübeck in 1629.
+## Starting the campaign
 
-The Commonwealth tag is currently only a country definition and history entry; it has not yet been assigned a complete set of states, and is therefore not a finished playable country. Country-specific events and conditional diplomacy also remain future work.
+Enable only this total-conversion mod and select **The Bohemian Revolt (23 May 1618)** in the bookmark list. Do not start from the vanilla 1936 bookmark: the state and country history is authored for 1618. The descriptor targets HOI4 1.18.1.0; the attached log's invalid wildcard version belongs to a different active Workshop mod. Review `error.log` after launch.
 
-## Country roster and dated decisions
-
-The named major powers have country histories and country-specific openings. Dated decisions now provide milestone choices for Bohemia, the Habsburg Monarchy, Bavaria, the Palatinate, Denmark-Norway, Sweden, France, Spain, the Dutch Republic, Saxony, Brandenburg and the Commonwealth. Decisions are political abstractions using political power and stability; they do not represent exact historical budgets or force the historical result.
-
-This roster is still incomplete against the intended campaign: Savoy, Hesse-Kassel, and additional imperial estates/leagues have not yet been added. The Commonwealth currently lacks owned states. All countries still need complete state assignments, leaders/advisors with dated succession, balanced period-specific research, and conditional event/focus branches. Do not treat the current campaign as fully playable until those are implemented and the game log is clean.
-
-## Map assignment pass
-
-Using the installed game's state definitions, the campaign now assigns playable land to the Polish-Lithuanian Commonwealth (Poland and Lithuania approximated through modern Polish/Lithuanian states), Savoy (Savoy and Piedmont), and Hesse-Kassel (represented by the modern Nassau state as a geographic proxy). Sweden receives Uusimaa, Denmark retains Jutland and Schleswig-Holstein, the Dutch retain Gelderland and Friesland, and Spain holds modern Flanders/Wallonia as a proxy for the Spanish Netherlands. Austria receives Upper Austria and Tyrol.
-
-These are state-level approximations on a modern map, not reconstructed 1618 provincial borders. The full HRE remains represented by selected playable estates rather than an emperor-owned sovereign state; Spanish Netherlands is represented as Spanish territory. More imperial states and the precise 1618 ownership of Baltic/Livonian territories remain to be mapped and reviewed.
+The supplied error log also included errors from other active Workshop mods. In particular, its invalid `supported_version` entry referred to Workshop item 3484281653 (Red Dusk Mapmode), not this mod's Workshop item. Run the next check with other total conversions and map mods disabled so remaining errors can be attributed correctly.

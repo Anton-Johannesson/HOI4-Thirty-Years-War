@@ -2,13 +2,7 @@ focus_tree = {
     id = BAV_focus
     country = { factor = 0 modifier = { add = 10 tag = BAV } }
     default = no
-
-    focus = {
-        id = BAV_maximilian_leadership
-        icon = GFX_goal_generic_political_reform
-        x = 0
-        y = 0
-        cost = 10
-        completion_reward = {}
-    }
+    focus = { id = BAV_maximilian_leadership icon = GFX_goal_generic_political_pressure x = 1 y = 0 cost = 8 completion_reward = { add_political_power = 50 set_country_flag = tyw_maximilian_leads } }
+    focus = { id = BAV_catholic_league icon = GFX_goal_generic_military_deal x = 0 y = 1 cost = 10 prerequisite = { focus = BAV_maximilian_leadership } completion_reward = { add_war_support = 0.05 set_country_flag = tyw_league_bavaria } }
+    focus = { id = BAV_electoral_dignity icon = GFX_goal_generic_defence x = 2 y = 1 cost = 10 prerequisite = { focus = BAV_maximilian_leadership } completion_reward = { add_stability = 0.05 set_country_flag = tyw_bavarian_dignity } }
 }

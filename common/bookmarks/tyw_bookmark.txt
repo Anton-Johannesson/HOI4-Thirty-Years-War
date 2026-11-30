@@ -1,6 +1,10 @@
 bookmarks = {
     bookmark = {
         name = "TYW_BOOKMARK_NAME"
-        date = "1618.5.23"
+        desc = "TYW_BOOKMARK_DESC"
+        date = 1618.5.23.12
+        picture = "GFX_select_date_1939"
+        default_country = "BOH"
+        filters = { new_content continent }
     }
 }

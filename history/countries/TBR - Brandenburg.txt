@@ -1,3 +1,5 @@
+set_research_slots = 2
+oob = "TBR_1618"
 capital = 64
 
 set_politics = {
@@ -13,7 +15,6 @@ set_war_support = 0.30
 create_country_leader = {
     name = "Georg Wilhelm"
     desc = "POLITICS_GEORG_WILHELM_DESC"
-    picture = "GFX_portrait_BRA_georg_wilhelm"
     expire = "1640.12.1"
     ideology = despotism
     traits = { }
@@ -21,7 +22,9 @@ create_country_leader = {
 
 set_technology = {
     infantry_weapons = 1
-    tech_support = 1
+    tyw_pike_shot_drill = 1
+
 }
 
 set_convoys = 10
+add_ideas = { tyw_estate_autonomy }

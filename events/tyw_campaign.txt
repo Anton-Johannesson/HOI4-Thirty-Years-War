@@ -30,7 +30,7 @@ country_event = {
         name = tyw.2.a
         add_stability = -0.10
         set_global_flag = tyw_bohemian_crown_offered
-        country_event = { id = tyw.3 days = 365 }
+        country_event = { id = tyw.3 days = 470 }
     }
 }
 
@@ -44,7 +44,16 @@ country_event = {
     trigger = { tag = BOH has_global_flag = tyw_bohemian_crown_offered }
     option = {
         name = tyw.3.a
+        trigger = { 9 = { is_controlled_by = BOH } }
         add_war_support = 0.10
+        add_stability = -0.05
+        set_global_flag = tyw_white_mountain_survived
+        country_event = { id = tyw.4 days = 1600 }
+    }
+    option = {
+        name = tyw.3.b
+        trigger = { NOT = { 9 = { is_controlled_by = BOH } } }
+        add_war_support = -0.10
         add_stability = -0.10
         set_global_flag = tyw_white_mountain_defeat
         country_event = { id = tyw.4 days = 1600 }
@@ -58,7 +67,13 @@ country_event = {
     picture = GFX_report_event_generic
     is_triggered_only = yes
     fire_only_once = yes
-    trigger = { tag = BOH has_global_flag = tyw_white_mountain_defeat }
+    trigger = {
+        tag = BOH
+        OR = {
+            has_global_flag = tyw_white_mountain_defeat
+            has_global_flag = tyw_white_mountain_survived
+        }
+    }
     option = {
         name = tyw.4.a
         set_global_flag = tyw_danish_phase
@@ -77,7 +92,7 @@ country_event = {
     option = {
         name = tyw.5.a
         set_global_flag = tyw_swedish_phase
-        country_event = { id = tyw.6 days = 1700 }
+        country_event = { id = tyw.6 days = 1950 }
     }
 }
 
@@ -92,7 +107,7 @@ country_event = {
     option = {
         name = tyw.6.a
         set_global_flag = tyw_french_phase
-        country_event = { id = tyw.7 days = 4700 }
+        country_event = { id = tyw.7 days = 4900 }
     }
 }
 

@@ -1,3 +1,5 @@
+set_research_slots = 2
+oob = "BAV_1618"
 capital = 52
 
 set_politics = {
@@ -13,7 +15,6 @@ set_war_support = 0.40
 create_country_leader = {
     name = "Maximilian I"
     desc = "POLITICS_MAXIMILIAN_I_DESC"
-    picture = "GFX_portrait_BAV_maximilian_i"
     expire = "1651.9.27"
     ideology = despotism
     traits = { }
@@ -21,7 +22,9 @@ create_country_leader = {
 
 set_technology = {
     infantry_weapons = 1
-    tech_support = 1
+    tyw_pike_shot_drill = 1
+
 }
 
 set_convoys = 10
+add_ideas = { tyw_catholic_league }

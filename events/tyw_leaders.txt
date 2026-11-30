@@ -145,7 +145,7 @@ country_event = {
     id = tyw_leaders.8
     is_triggered_only = yes
     fire_only_once = yes
-    trigger = { tag = HES }
+    trigger = { tag = THK }
     title = tyw_leaders.start.t
     desc = tyw_leaders.start.d
     option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.18 days = 3340 } }
@@ -154,7 +154,7 @@ country_event = {
     id = tyw_leaders.18
     is_triggered_only = yes
     fire_only_once = yes
-    trigger = { tag = HES }
+    trigger = { tag = THK }
     title = tyw_leaders.18.t
     desc = tyw_leaders.18.d
     option = { name = tyw.leaders.ok create_country_leader = { name = "William V" ideology = despotism expire = "1637.9.21" traits = { } } }
