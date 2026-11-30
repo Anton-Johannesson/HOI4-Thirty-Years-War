@@ -1,0 +1,199 @@
+add_namespace = tyw_leaders
+
+country_event = {
+    id = tyw_leaders.1
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = TSW }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.11 days = 5290 } }
+}
+country_event = {
+    id = tyw_leaders.11
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = TSW }
+    title = tyw_leaders.11.t
+    desc = tyw_leaders.11.d
+    option = {
+        name = tyw.leaders.ok
+        create_country_leader = { name = "Christina" ideology = despotism expire = "1654.6.6" traits = { } }
+        add_stability = -0.05
+    }
+}
+
+country_event = {
+    id = tyw_leaders.2
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = TFR }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.12 days = 9100 } }
+}
+country_event = {
+    id = tyw_leaders.12
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = TFR }
+    title = tyw_leaders.12.t
+    desc = tyw_leaders.12.d
+    option = {
+        name = tyw.leaders.ok
+        create_country_leader = { name = "Louis XIV" ideology = despotism expire = "1715.9.1" traits = { } }
+        add_stability = -0.05
+    }
+}
+
+country_event = {
+    id = tyw_leaders.3
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = TDN }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.13 days = 10870 } }
+}
+country_event = {
+    id = tyw_leaders.13
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = TDN }
+    title = tyw_leaders.13.t
+    desc = tyw_leaders.13.d
+    option = { name = tyw.leaders.ok create_country_leader = { name = "Frederick III" ideology = despotism expire = "1670.2.9" traits = { } } }
+}
+
+country_event = {
+    id = tyw_leaders.4
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = DUT }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.14 days = 2160 } }
+}
+country_event = {
+    id = tyw_leaders.14
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = DUT }
+    title = tyw_leaders.14.t
+    desc = tyw_leaders.14.d
+    option = { name = tyw.leaders.ok create_country_leader = { name = "Frederick Henry" ideology = despotism expire = "1647.3.14" traits = { } } }
+}
+
+country_event = {
+    id = tyw_leaders.5
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = TSP }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.15 days = 1040 } }
+}
+country_event = {
+    id = tyw_leaders.15
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = TSP }
+    title = tyw_leaders.15.t
+    desc = tyw_leaders.15.d
+    option = { name = tyw.leaders.ok create_country_leader = { name = "Philip IV" ideology = despotism expire = "1665.9.17" traits = { } } }
+}
+
+country_event = {
+    id = tyw_leaders.6
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = PLC }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.16 days = 5090 } }
+}
+country_event = {
+    id = tyw_leaders.16
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = PLC }
+    title = tyw_leaders.16.t
+    desc = tyw_leaders.16.d
+    option = { name = tyw.leaders.ok create_country_leader = { name = "Władysław IV Vasa" ideology = despotism expire = "1648.5.20" traits = { } } }
+}
+
+country_event = {
+    id = tyw_leaders.7
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SAV }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.17 days = 4440 } }
+}
+country_event = {
+    id = tyw_leaders.17
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SAV }
+    title = tyw_leaders.17.t
+    desc = tyw_leaders.17.d
+    option = { name = tyw.leaders.ok create_country_leader = { name = "Victor Amadeus I" ideology = despotism expire = "1637.10.7" traits = { } } }
+}
+
+country_event = {
+    id = tyw_leaders.8
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = HES }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.18 days = 3340 } }
+}
+country_event = {
+    id = tyw_leaders.18
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = HES }
+    title = tyw_leaders.18.t
+    desc = tyw_leaders.18.d
+    option = { name = tyw.leaders.ok create_country_leader = { name = "William V" ideology = despotism expire = "1637.9.21" traits = { } } }
+}
+
+country_event = {
+    id = tyw_leaders.9
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.19 days = 540 } }
+}
+country_event = {
+    id = tyw_leaders.19
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH }
+    title = tyw_leaders.19.t
+    desc = tyw_leaders.19.d
+    option = { name = tyw.leaders.ok create_country_leader = { name = "Frederick V" ideology = despotism expire = "1632.11.29" traits = { } } add_war_support = 0.05 }
+}
+
+country_event = {
+    id = tyw_leaders.10
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = HAB }
+    title = tyw_leaders.start.t
+    desc = tyw_leaders.start.d
+    option = { name = tyw.leaders.ok country_event = { id = tyw_leaders.20 days = 6800 } }
+}
+country_event = {
+    id = tyw_leaders.20
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = HAB }
+    title = tyw_leaders.20.t
+    desc = tyw_leaders.20.d
+    option = { name = tyw.leaders.ok create_country_leader = { name = "Ferdinand III" ideology = despotism expire = "1657.4.2" traits = { } } }
+}

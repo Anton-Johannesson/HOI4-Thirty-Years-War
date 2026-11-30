@@ -2,8 +2,17 @@ on_actions = {
     on_startup = {
         effect = {
             every_country = {
-                limit = { tag = BOH }
-                country_event = { id = tyw.1 }
+                if = { limit = { tag = BOH } country_event = { id = tyw.1 } }
+                if = { limit = { tag = TSW } country_event = { id = tyw_leaders.1 } }
+                if = { limit = { tag = TFR } country_event = { id = tyw_leaders.2 } }
+                if = { limit = { tag = TDN } country_event = { id = tyw_leaders.3 } }
+                if = { limit = { tag = DUT } country_event = { id = tyw_leaders.4 } }
+                if = { limit = { tag = TSP } country_event = { id = tyw_leaders.5 } }
+                if = { limit = { tag = PLC } country_event = { id = tyw_leaders.6 } }
+                if = { limit = { tag = SAV } country_event = { id = tyw_leaders.7 } }
+                if = { limit = { tag = HES } country_event = { id = tyw_leaders.8 } }
+                if = { limit = { tag = BOH } country_event = { id = tyw_leaders.9 } }
+                if = { limit = { tag = HAB } country_event = { id = tyw_leaders.10 } }
             }
         }
     }
