@@ -1,5 +1,5 @@
 set_research_slots = 2
-oob = "SAX_1618"
+oob = "TSX_1618"
 capital = 65
 
 set_politics = {

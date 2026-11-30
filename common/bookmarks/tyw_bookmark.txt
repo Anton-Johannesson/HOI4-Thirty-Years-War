@@ -6,5 +6,19 @@ bookmarks = {
         picture = "GFX_select_date_1939"
         default_country = "BOH"
         filters = { new_content continent }
+        BOH = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { BOH_defenestration } }
+        HAB = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { HAB_secure_bohemian_crown } }
+        BAV = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { BAV_maximilian_leadership } }
+        TPL = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { TPL_frederick_v_king } }
+        TSW = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { TSW_baltic_security } }
+        TDN = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { TDN_defend_north_german_rights } }
+        TFR = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { TFR_richelieu_diplomacy } }
+        TSP = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { TSP_support_habsburgs } }
+        DUT = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { DUT_eighty_years_war } }
+        TSX = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { SAX_lutheran_bastion } }
+        TBR = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { TBR_hohenzollern_dynasty } }
+        PLC = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { PLC_vasa_dynasty } }
+        SAV = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { SAV_balance_great_powers } }
+        THK = { history = TYW_BOOKMARK_COUNTRY_DESC ideology = neutrality focuses = { HES_landgrave_authority } }
     }
 }

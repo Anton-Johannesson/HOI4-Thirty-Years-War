@@ -1,5 +1,5 @@
 division_template = {
-    name = "SAX_PikeShot"
+    name = "TSX_PikeShot"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
@@ -14,14 +14,14 @@ units = {
     division = {
         division_name = { is_name_ordered = yes name_order = 1 }
         location = 514
-        division_template = "SAX_PikeShot"
+        division_template = "TSX_PikeShot"
         start_experience_factor = 0.1
         start_equipment_factor = 1.0
     }
     division = {
         division_name = { is_name_ordered = yes name_order = 2 }
         location = 514
-        division_template = "SAX_PikeShot"
+        division_template = "TSX_PikeShot"
         start_experience_factor = 0.1
         start_equipment_factor = 1.0
     }

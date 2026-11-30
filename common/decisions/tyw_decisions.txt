@@ -118,7 +118,7 @@ tyw_political_decisions = {
         }
         SAX_prague_peace = {
             icon = generic_political_discourse
-            allowed = { original_tag = SAX }
+            allowed = { original_tag = TSX }
             cost = 75
             available = { date > 1634.1.1 date < 1637.1.1 NOT = { has_country_flag = tyw_prague_peace } }
             complete_effect = { set_country_flag = tyw_prague_peace add_stability = 0.05 }
