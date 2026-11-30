@@ -24,6 +24,6 @@ The base game still contains modern equipment and research categories. Most post
 
 ## Starting the campaign
 
-Enable only this total-conversion mod. It replaces the vanilla bookmark list with **The Bohemian Revolt (23 May 1618)**, the only scenario authored by this mod; confirm that date before starting. The descriptor targets HOI4 1.20.x, including the 1.20.1 game build in the supplied crash report. Review `error.log` after launch.
+Enable only this total-conversion mod. It replaces the vanilla bookmark list with **The Bohemian Revolt (23 May 1618)** and sets the engine campaign period to 23 May 1618–1 January 1650. The descriptor targets HOI4 1.20.x, including the 1.20.1 game build in the supplied crash report. Review `error.log` after launch.
 
-The 30 November crash reports list only this mod as active, but both reach 1936 history initialization. That means the 1618 campaign was not the selected scenario in those runs. The Iraq warning comes from the installed base game's 1936 history file; missing modern vehicle entities/textures are not used by the 1618 scenario. The bookmark replacement makes the TYW scenario the sole available start.
+The 30 November crash reports list only this mod as active and stop during 1936 history initialization, before the front end appears. The Iraq warning comes from the installed base game's 1936 history file; missing modern vehicle entities/textures are unrelated to the 1618 scenario. The custom start-date define is intended to make startup initialize the campaign at 1618 instead.
