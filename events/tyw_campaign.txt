@@ -1,0 +1,113 @@
+add_namespace = tyw
+
+country_event = {
+    id = tyw.1
+    title = tyw.1.t
+    desc = tyw.1.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH }
+    immediate = { set_global_flag = tyw_bohemian_revolt }
+    option = {
+        name = tyw.1.a
+        add_stability = -0.10
+        add_war_support = 0.05
+        set_country_flag = tyw_revolt_begun
+        country_event = { id = tyw.2 days = 430 }
+    }
+}
+
+country_event = {
+    id = tyw.2
+    title = tyw.2.t
+    desc = tyw.2.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH has_country_flag = tyw_revolt_begun }
+    option = {
+        name = tyw.2.a
+        add_stability = -0.10
+        set_global_flag = tyw_bohemian_crown_offered
+        country_event = { id = tyw.3 days = 365 }
+    }
+}
+
+country_event = {
+    id = tyw.3
+    title = tyw.3.t
+    desc = tyw.3.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH has_global_flag = tyw_bohemian_crown_offered }
+    option = {
+        name = tyw.3.a
+        add_war_support = 0.10
+        add_stability = -0.10
+        set_global_flag = tyw_white_mountain_defeat
+        country_event = { id = tyw.4 days = 1600 }
+    }
+}
+
+country_event = {
+    id = tyw.4
+    title = tyw.4.t
+    desc = tyw.4.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH has_global_flag = tyw_white_mountain_defeat }
+    option = {
+        name = tyw.4.a
+        set_global_flag = tyw_danish_phase
+        country_event = { id = tyw.5 days = 1700 }
+    }
+}
+
+country_event = {
+    id = tyw.5
+    title = tyw.5.t
+    desc = tyw.5.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH has_global_flag = tyw_danish_phase }
+    option = {
+        name = tyw.5.a
+        set_global_flag = tyw_swedish_phase
+        country_event = { id = tyw.6 days = 1700 }
+    }
+}
+
+country_event = {
+    id = tyw.6
+    title = tyw.6.t
+    desc = tyw.6.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH has_global_flag = tyw_swedish_phase }
+    option = {
+        name = tyw.6.a
+        set_global_flag = tyw_french_phase
+        country_event = { id = tyw.7 days = 4700 }
+    }
+}
+
+country_event = {
+    id = tyw.7
+    title = tyw.7.t
+    desc = tyw.7.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = BOH has_global_flag = tyw_french_phase }
+    option = {
+        name = tyw.7.a
+        set_global_flag = tyw_westphalian_peace
+        add_stability = 0.10
+        add_war_support = -0.20
+    }
+}

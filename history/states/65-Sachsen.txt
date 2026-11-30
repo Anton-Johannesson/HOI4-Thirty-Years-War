@@ -11,8 +11,8 @@ state = {
 
 	history = {
 
-		owner = TSX
-		add_core_of = TSX
+		owner = SAX
+		add_core_of = SAX
 
 		buildings = {
 			infrastructure = 4

@@ -6,9 +6,51 @@ focus_tree = {
     focus = {
         id = BOH_defenestration
         icon = GFX_goal_generic_political_reform
-        x = 0
+        x = 1
         y = 0
+        cost = 5
+        completion_reward = {
+            add_stability = -0.05
+            add_political_power = 50
+            set_country_flag = tyw_estates_in_revolt
+        }
+    }
+    focus = {
+        id = BOH_seek_union
+        icon = GFX_goal_generic_diplomatic_treaty
+        x = 0
+        y = 1
+        cost = 7
+        prerequisite = { focus = BOH_defenestration }
+        completion_reward = {
+            add_war_support = 0.05
+            set_country_flag = tyw_sought_protestant_support
+        }
+    }
+    focus = {
+        id = BOH_offer_crown
+        icon = GFX_goal_generic_political_pressure
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = BOH_defenestration }
+        completion_reward = {
+            add_political_power = 75
+            set_country_flag = tyw_crown_offer_prepared
+        }
+    }
+    focus = {
+        id = BOH_mobilise_estates
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 1
+        y = 2
         cost = 10
-        completion_reward = {}
+        prerequisite = { focus = BOH_seek_union }
+        prerequisite = { focus = BOH_offer_crown }
+        completion_reward = {
+            add_war_support = 0.10
+            add_command_power = 10
+            set_country_flag = tyw_estates_mobilised
+        }
     }
 }

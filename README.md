@@ -1,2 +1,22 @@
-# HOI4 Thirty Years War
-A Hearts of Iron IV total conversion mod set during the Thirty Years' War (1618–1648), featuring period-accurate nations, ideologies, and technology.
+# HOI4 Thirty Years' War
+
+This repository is an early total-conversion prototype for a 1618 bookmark. Eleven custom tags, partial country/state history, a Bohemian opening focus, and a scripted chronology are present. The vanilla HOI4 map and most vanilla countries remain, so this is not yet a complete Europe-wide campaign.
+
+## Current campaign content
+
+- Start date: 23 May 1618, the Prague Defenestration.
+- Bohemian focus choices cover the estates' liberties, Protestant support, the crown question and mobilisation.
+- The event chronology covers the Bohemian revolt and crown crisis, White Mountain, the Danish and Swedish interventions, French entry, and Westphalia.
+- These later events are narrative milestones. They do not automatically declare wars, change owners, spawn historically composed armies, or implement treaty clauses. Player choices and the game state can diverge from history, so the fixed chronology is a scaffold rather than a simulation.
+
+## Historical assumptions and known gaps
+
+The start precedes Frederick V's acceptance of the Bohemian crown in 1619. The chain places White Mountain around 1620, Christian IV's intervention in 1625, Sweden's intervention around 1630, French entry in 1635, and Westphalia in 1648. These are approximate timings. The sequence currently narrates events from the Bohemian perspective and needs country-specific responses, conditional branches and a genuinely negotiated peace.
+
+The existing map reuses modern HOI4 state boundaries and province assignments. Names and borders therefore do not correspond to the seventeenth-century Empire. The small number of converted states also leaves modern-era countries and content elsewhere. The state files need a dedicated map/history pass before the campaign can represent Europe accurately.
+
+The project still uses vanilla military equipment and many modern state definitions. There is no custom Pike-and-Shot technology tree, complete order of battle, or developed economy/war-finance system. HOI4's industrial and supply mechanics need deliberate adaptation before they can stand in for mercenary recruitment, sieges and fiscal strain.
+
+## Loading
+
+Enable the mod through the HOI4 launcher and select the 1618 bookmark. The descriptor targets HOI4 1.18.1; adjust it if the installed game version differs. This workspace has not been validated in the game executable, so inspect `error.log` after launch.

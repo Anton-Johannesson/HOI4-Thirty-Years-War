@@ -1,0 +1,9 @@
+l_english:
+ BOH_defenestration:0 "Defend the Estates' Liberties"
+ BOH_defenestration_desc:0 "The revolt began over the rights guaranteed to the Bohemian estates and the limits of royal authority."
+ BOH_seek_union:0 "Appeal to the Protestant Union"
+ BOH_seek_union_desc:0 "Seek political and financial support from Protestant princes, while recognizing that their interests do not always align with ours."
+ BOH_offer_crown:0 "Choose a New King"
+ BOH_offer_crown_desc:0 "The estates may depose Ferdinand and invite Frederick V, a decision that risks widening the conflict."
+ BOH_mobilise_estates:0 "Mobilise the Estates"
+ BOH_mobilise_estates_desc:0 "Raise forces through the estates and prepare to defend the kingdom. Their resources and commitment remain limited."
