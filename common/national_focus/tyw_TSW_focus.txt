@@ -2,13 +2,30 @@ focus_tree = {
     id = TSW_focus
     country = { factor = 0 modifier = { add = 10 tag = TSW } }
     default = no
-
     focus = {
-        id = TSW_baltic_dominion
-        icon = GFX_goal_generic_political_reform
-        x = 0
+        id = TSW_baltic_security
+        icon = GFX_goal_generic_navy
+        x = 1
         y = 0
+        cost = 8
+        completion_reward = { add_political_power = 50 set_country_flag = tyw_baltic_security }
+    }
+    focus = {
+        id = TSW_truce_altmark
+        icon = GFX_goal_generic_diplomatic_treaty
+        x = 0
+        y = 1
         cost = 10
-        completion_reward = {}
+        prerequisite = { focus = TSW_baltic_security }
+        completion_reward = { add_stability = 0.05 set_country_flag = tyw_altmark_negotiations }
+    }
+    focus = {
+        id = TSW_intervene_empire
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 2
+        y = 1
+        cost = 10
+        prerequisite = { focus = TSW_baltic_security }
+        completion_reward = { add_war_support = 0.05 add_command_power = 15 set_country_flag = tyw_swedish_intervention }
     }
 }

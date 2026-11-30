@@ -2,13 +2,30 @@ focus_tree = {
     id = TFR_focus
     country = { factor = 0 modifier = { add = 10 tag = TFR } }
     default = no
-
     focus = {
-        id = TFR_richelieu_rise
-        icon = GFX_goal_generic_political_reform
-        x = 0
+        id = TFR_richelieu_diplomacy
+        icon = GFX_goal_generic_diplomatic_treaty
+        x = 1
         y = 0
+        cost = 8
+        completion_reward = { add_political_power = 50 set_country_flag = tyw_french_subsidies }
+    }
+    focus = {
+        id = TFR_subsidise_sweden
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 0
+        y = 1
         cost = 10
-        completion_reward = {}
+        prerequisite = { focus = TFR_richelieu_diplomacy }
+        completion_reward = { add_war_support = 0.05 set_country_flag = tyw_baerwalde_subsidies }
+    }
+    focus = {
+        id = TFR_open_war
+        icon = GFX_goal_generic_major_war
+        x = 2
+        y = 1
+        cost = 12
+        prerequisite = { focus = TFR_richelieu_diplomacy }
+        completion_reward = { add_command_power = 15 set_country_flag = tyw_france_ready_for_war }
     }
 }

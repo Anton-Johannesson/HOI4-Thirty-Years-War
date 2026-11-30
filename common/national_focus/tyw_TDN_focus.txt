@@ -2,13 +2,30 @@ focus_tree = {
     id = TDN_focus
     country = { factor = 0 modifier = { add = 10 tag = TDN } }
     default = no
-
     focus = {
-        id = TDN_danish_intervention
-        icon = GFX_goal_generic_political_reform
-        x = 0
+        id = TDN_defend_north_german_rights
+        icon = GFX_goal_generic_diplomatic_treaty
+        x = 1
         y = 0
+        cost = 8
+        completion_reward = { add_political_power = 50 set_country_flag = tyw_danish_intervention_debate }
+    }
+    focus = {
+        id = TDN_raise_estates
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 0
+        y = 1
         cost = 10
-        completion_reward = {}
+        prerequisite = { focus = TDN_defend_north_german_rights }
+        completion_reward = { add_war_support = 0.05 add_command_power = 10 set_country_flag = tyw_danish_levies }
+    }
+    focus = {
+        id = TDN_seek_lubeck_peace
+        icon = GFX_goal_generic_diplomatic_treaty
+        x = 2
+        y = 1
+        cost = 10
+        prerequisite = { focus = TDN_defend_north_german_rights }
+        completion_reward = { add_stability = 0.05 set_country_flag = tyw_danish_peace_policy }
     }
 }
