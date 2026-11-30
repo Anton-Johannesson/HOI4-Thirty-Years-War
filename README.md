@@ -24,3 +24,9 @@ Enable the mod through the HOI4 launcher and select the 1618 bookmark. The descr
 Recent country-specific additions include Swedish, Danish and French focus branches and a Polish-Lithuanian Commonwealth tag with Sigismund III Vasa as ruler. The Baltic context matters: Sweden remained engaged with the Commonwealth until the 1629 Truce of Altmark, mediated in part by France, before its 1630 German landing. France's 1631 Treaty of Bärwalde subsidised the Swedish war effort; France entered open war against Spain in 1635. Denmark's 1625 intervention arose from Christian IV's position as both king and imperial prince, and ended with Lübeck in 1629.
 
 The Commonwealth tag is currently only a country definition and history entry; it has not yet been assigned a complete set of states, and is therefore not a finished playable country. Country-specific events and conditional diplomacy also remain future work.
+
+## Country roster and dated decisions
+
+The named major powers have country histories and country-specific openings. Dated decisions now provide milestone choices for Bohemia, the Habsburg Monarchy, Bavaria, the Palatinate, Denmark-Norway, Sweden, France, Spain, the Dutch Republic, Saxony, Brandenburg and the Commonwealth. Decisions are political abstractions using political power and stability; they do not represent exact historical budgets or force the historical result.
+
+This roster is still incomplete against the intended campaign: Savoy, Hesse-Kassel, and additional imperial estates/leagues have not yet been added. The Commonwealth currently lacks owned states. All countries still need complete state assignments, leaders/advisors with dated succession, balanced period-specific research, and conditional event/focus branches. Do not treat the current campaign as fully playable until those are implemented and the game log is clean.

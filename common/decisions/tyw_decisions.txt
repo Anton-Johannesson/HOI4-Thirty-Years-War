@@ -1,3 +1,131 @@
 tyw_political_decisions = {
-    # Placeholder decisions for the Thirty Years' War mod
+    # Date-gated decisions model political commitments through existing HOI4 political power.
+    tyw_timeline = {
+        icon = generic_political_discourse
+        allowed = { original_tag = BOH }
+        visible = { date > 1618.5.22 }
+        BOH_estates_appeal = {
+            icon = generic_political_discourse
+            cost = 50
+            available = { date > 1618.5.22 NOT = { has_country_flag = tyw_bohemian_appeal } }
+            visible = { date < 1621.1.1 }
+            complete_effect = { set_country_flag = tyw_bohemian_appeal add_stability = -0.03 add_war_support = 0.05 }
+            ai_will_do = { factor = 1 }
+        }
+        HAB_imperial_diet = {
+            icon = generic_diplomatic_exchange
+            allowed = { original_tag = HAB }
+            cost = 75
+            available = { date > 1619.1.1 NOT = { has_country_flag = tyw_imperial_diet } }
+            visible = { date < 1625.1.1 }
+            complete_effect = { set_country_flag = tyw_imperial_diet add_political_power = 25 }
+            ai_will_do = { factor = 1 }
+        }
+        BAV_catholic_league = {
+            icon = generic_allies_build_infantry
+            allowed = { original_tag = BAV }
+            cost = 50
+            available = { date > 1618.5.22 NOT = { has_country_flag = tyw_league_mobilised } }
+            visible = { date < 1630.1.1 }
+            complete_effect = { set_country_flag = tyw_league_mobilised add_war_support = 0.05 }
+            ai_will_do = { factor = 1 }
+        }
+        TPL_accept_crown = {
+            icon = generic_political_pressure
+            allowed = { original_tag = TPL }
+            cost = 100
+            available = { date > 1619.1.1 date < 1620.1.1 NOT = { has_country_flag = tyw_bohemian_crown_accepted } }
+            complete_effect = { set_country_flag = tyw_bohemian_crown_accepted add_stability = -0.05 add_war_support = 0.10 }
+            ai_will_do = { factor = 0.2 }
+        }
+        TDN_danish_intervention = {
+            icon = generic_allies_build_infantry
+            allowed = { original_tag = TDN }
+            cost = 100
+            available = { date > 1625.1.1 date < 1627.1.1 NOT = { has_country_flag = tyw_danish_intervention } }
+            complete_effect = { set_country_flag = tyw_danish_intervention add_war_support = 0.10 add_stability = -0.05 }
+            ai_will_do = { factor = 0.5 }
+        }
+        TDN_lubeck_peace = {
+            icon = generic_diplomatic_exchange
+            allowed = { original_tag = TDN }
+            cost = 50
+            available = { date > 1628.1.1 date < 1630.1.1 NOT = { has_country_flag = tyw_lubeck_peace } }
+            complete_effect = { set_country_flag = tyw_lubeck_peace add_stability = 0.05 add_war_support = -0.10 }
+            ai_will_do = { factor = 1 }
+        }
+        TSW_altmark_truce = {
+            icon = generic_diplomatic_exchange
+            allowed = { original_tag = TSW }
+            cost = 75
+            available = { date > 1628.1.1 date < 1630.1.1 NOT = { has_country_flag = tyw_altmark_truce } }
+            complete_effect = { set_country_flag = tyw_altmark_truce add_stability = 0.05 }
+            ai_will_do = { factor = 1 }
+        }
+        TSW_german_intervention = {
+            icon = generic_allies_build_infantry
+            allowed = { original_tag = TSW }
+            cost = 100
+            available = { date > 1629.1.1 date < 1632.1.1 has_country_flag = tyw_altmark_truce NOT = { has_country_flag = tyw_swedish_intervention } }
+            complete_effect = { set_country_flag = tyw_swedish_intervention add_war_support = 0.10 }
+            ai_will_do = { factor = 0.75 }
+        }
+        TFR_baerwalde_subsidies = {
+            icon = generic_diplomatic_exchange
+            allowed = { original_tag = TFR }
+            cost = 75
+            available = { date > 1630.1.1 date < 1633.1.1 NOT = { has_country_flag = tyw_baerwalde_subsidies } }
+            complete_effect = { set_country_flag = tyw_baerwalde_subsidies add_political_power = 25 }
+            ai_will_do = { factor = 1 }
+        }
+        TFR_declared_war = {
+            icon = generic_allies_build_infantry
+            allowed = { original_tag = TFR }
+            cost = 100
+            available = { date > 1634.1.1 date < 1637.1.1 NOT = { has_country_flag = tyw_france_declared_war } }
+            complete_effect = { set_country_flag = tyw_france_declared_war add_war_support = 0.10 add_stability = -0.05 }
+            ai_will_do = { factor = 0.75 }
+        }
+        PLC_altmark = {
+            icon = generic_diplomatic_exchange
+            allowed = { original_tag = PLC }
+            cost = 75
+            available = { date > 1628.1.1 date < 1630.1.1 NOT = { has_country_flag = tyw_altmark_signed } }
+            complete_effect = { set_country_flag = tyw_altmark_signed add_stability = 0.05 add_war_support = -0.05 }
+            ai_will_do = { factor = 1 }
+        }
+        TSP_flanders_route = {
+            icon = generic_trade
+            allowed = { original_tag = TSP }
+            cost = 50
+            available = { date > 1618.5.22 NOT = { has_country_flag = tyw_flanders_route_secured } }
+            complete_effect = { set_country_flag = tyw_flanders_route_secured add_political_power = 25 }
+            ai_will_do = { factor = 1 }
+        }
+        DUT_truce_1629 = {
+            icon = generic_diplomatic_exchange
+            allowed = { original_tag = DUT }
+            cost = 75
+            available = { date > 1628.1.1 date < 1631.1.1 NOT = { has_country_flag = tyw_dutch_truce } }
+            complete_effect = { set_country_flag = tyw_dutch_truce add_stability = 0.05 }
+            ai_will_do = { factor = 1 }
+        }
+        TBR_neutrality = {
+            icon = generic_political_discourse
+            allowed = { original_tag = TBR }
+            cost = 50
+            available = { date > 1618.5.22 NOT = { has_country_flag = tyw_brandenburg_neutrality } }
+            visible = { date < 1631.1.1 }
+            complete_effect = { set_country_flag = tyw_brandenburg_neutrality add_stability = 0.05 }
+            ai_will_do = { factor = 1 }
+        }
+        SAX_prague_peace = {
+            icon = generic_diplomatic_exchange
+            allowed = { original_tag = SAX }
+            cost = 75
+            available = { date > 1634.1.1 date < 1637.1.1 NOT = { has_country_flag = tyw_prague_peace } }
+            complete_effect = { set_country_flag = tyw_prague_peace add_stability = 0.05 }
+            ai_will_do = { factor = 1 }
+        }
+    }
 }
